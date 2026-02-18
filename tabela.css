@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.limitar-secao {
+  width: 100%;
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+.topo {
+  background-color: #2f86d6;
+}
+
+.topo {
+  position: relative;
+  padding: 30px 0px;
+}
+
+.logo-topo {
+  position: relative;
+}
+
+.logo-topo img {
+  width: 80px;
+  margin-left: 135px;
+}
+
+.logo-topo div {
+  position: absolute;
+  top: 0px;
+  left: 230px;
+}
+
+.links {
+  position: absolute;
+  top: 65px;
+  right: 140px;
+}
+
+.logo-topo p {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 37px;
+}
+
+.links a {
+  font-size: 18px;
+  padding: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #fff;
+}
+
+.conteudo {
+  padding: 100px 0px;
+}
+
+.conteudo table {
+  margin: auto;
+}
+
+.oculto {
+  visibility: hidden;
+}
+
+.cabecalho {
+  text-align: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #f1f3f7;
+  border-right: 1px solid #f1f3f7;
+  background-color: #f1f3f7;
+}
+
+.cabecalho p {
+  font-size: 14px;
+  font-weight: 500;
+  color: #a8a4a4;
+}
+
+.cabecalho h2 {
+  font-size: 36px;
+}
+
+table tbody td {
+  text-align: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #f1f3f7;
+  border-right: 1px solid #f1f3f7;
+}
+
+.item {
+  background-color: #f1f3f7;
+  font-weight: 500;
+  text-align: left;
+}
+
+.marcador {
+  width: 20px;
+  height: 20px;
+  margin: auto;
+  background-color: #2f86d6;
+  border-radius: 100px;
+}
+
+.rodape {
+  padding-top: 70px;
+  background-color: #2f86d6;
+}
+
+.logo-rodape {
+  position: relative;
+  width: 320px;
+  margin: auto;
+}
+
+.logo-rodape img {
+  width: 80px;
+}
+
+.logo-rodape div {
+  position: absolute;
+  top: 0;
+  left: 95px;
+}
+
+.logo-rodape p {
+  text-align: center;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.texto-rodape {
+  text-align: center;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 20px 0 70px;
+}
+
+.creditos {
+  width: 100%;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  padding: 15px 0px;
+  background-color: #fff;
+}
+
+.creditos span {
+  color: #2f86d6;
+}
